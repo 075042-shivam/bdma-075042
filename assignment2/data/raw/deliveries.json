@@ -1,0 +1,2412 @@
+[
+  {
+    "delivery_id": "D001",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-01",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 31,
+    "basket_inr": 906
+  },
+  {
+    "delivery_id": "D002",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-02",
+    "zone": " east ",
+    "status": "Cancelled",
+    "promised_min": 35,
+    "actual_min": null,
+    "basket_inr": 549
+  },
+  {
+    "delivery_id": "D003",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-03",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 63,
+    "basket_inr": "275"
+  },
+  {
+    "delivery_id": "D004",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-04",
+    "zone": "West",
+    "status": "Cancelled",
+    "promised_min": 35,
+    "actual_min": null,
+    "basket_inr": 1106
+  },
+  {
+    "delivery_id": "D005",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-31",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 23,
+    "basket_inr": 888
+  },
+  {
+    "delivery_id": "D006",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-06",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 30,
+    "basket_inr": 910
+  },
+  {
+    "delivery_id": "D007",
+    "restaurant_id": "R999",
+    "order_date": "2026-11-07",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 32,
+    "basket_inr": 1148
+  },
+  {
+    "delivery_id": "D008",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-08",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 39,
+    "basket_inr": 490
+  },
+  {
+    "delivery_id": "D009",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-09",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": -5,
+    "actual_min": 20,
+    "basket_inr": 944
+  },
+  {
+    "delivery_id": "D010",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-10",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 62,
+    "basket_inr": 718
+  },
+  {
+    "delivery_id": "D011",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-11",
+    "zone": null,
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 817
+  },
+  {
+    "delivery_id": "D012",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-12",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 28,
+    "basket_inr": 639
+  },
+  {
+    "delivery_id": "D013",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-13",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 22,
+    "basket_inr": 773
+  },
+  {
+    "delivery_id": "D014",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-14",
+    "zone": "East",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 748
+  },
+  {
+    "delivery_id": "D015",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-15",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 31,
+    "basket_inr": 218
+  },
+  {
+    "delivery_id": "D016",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-16",
+    "zone": "West",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 1125
+  },
+  {
+    "delivery_id": "D017",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-17",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 21,
+    "basket_inr": 835
+  },
+  {
+    "delivery_id": "D018",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-18",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 35,
+    "basket_inr": 713
+  },
+  {
+    "delivery_id": "D019",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-19",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 25,
+    "basket_inr": 911
+  },
+  {
+    "delivery_id": "D020",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-20",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 57,
+    "basket_inr": 237
+  },
+  {
+    "delivery_id": "D021",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-21",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 29,
+    "basket_inr": 707
+  },
+  {
+    "delivery_id": "D022",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-22",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 18,
+    "basket_inr": 673
+  },
+  {
+    "delivery_id": "D023",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-23",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 33,
+    "basket_inr": 263
+  },
+  {
+    "delivery_id": "D024",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-24",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 49,
+    "basket_inr": 397
+  },
+  {
+    "delivery_id": "D025",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-25",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 26,
+    "basket_inr": 723
+  },
+  {
+    "delivery_id": "D026",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-26",
+    "zone": "East",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 538
+  },
+  {
+    "delivery_id": "D027",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-27",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 33,
+    "basket_inr": 728
+  },
+  {
+    "delivery_id": "D028",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-28",
+    "zone": "West",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 747
+  },
+  {
+    "delivery_id": "D029",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-01",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 31,
+    "basket_inr": 601
+  },
+  {
+    "delivery_id": "D030",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-02",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 25,
+    "basket_inr": 1087
+  },
+  {
+    "delivery_id": "D031",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-03",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 35,
+    "basket_inr": 669
+  },
+  {
+    "delivery_id": "D032",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-04",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 42,
+    "basket_inr": 779
+  },
+  {
+    "delivery_id": "D033",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-05",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 23,
+    "basket_inr": 1065
+  },
+  {
+    "delivery_id": "D034",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-06",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 41,
+    "basket_inr": 799
+  },
+  {
+    "delivery_id": "D035",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-07",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 39,
+    "basket_inr": 365
+  },
+  {
+    "delivery_id": "D036",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-08",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 26,
+    "basket_inr": 923
+  },
+  {
+    "delivery_id": "D037",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-09",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 26,
+    "basket_inr": 681
+  },
+  {
+    "delivery_id": "D038",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-10",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 41,
+    "basket_inr": 879
+  },
+  {
+    "delivery_id": "D039",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-11",
+    "zone": "South",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 662
+  },
+  {
+    "delivery_id": "D040",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-12",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 37,
+    "basket_inr": 276
+  },
+  {
+    "delivery_id": "D041",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-13",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 50,
+    "basket_inr": 554
+  },
+  {
+    "delivery_id": "D042",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-14",
+    "zone": "East",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 813
+  },
+  {
+    "delivery_id": "D043",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-15",
+    "zone": "South",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 428
+  },
+  {
+    "delivery_id": "D044",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-16",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 42,
+    "basket_inr": 1114
+  },
+  {
+    "delivery_id": "D045",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-17",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 25,
+    "basket_inr": 232
+  },
+  {
+    "delivery_id": "D046",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-18",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 41,
+    "basket_inr": 390
+  },
+  {
+    "delivery_id": "D047",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-19",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 29,
+    "basket_inr": 820
+  },
+  {
+    "delivery_id": "D048",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-20",
+    "zone": "West",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 431
+  },
+  {
+    "delivery_id": "D049",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-21",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 35,
+    "actual_min": null,
+    "basket_inr": 1102
+  },
+  {
+    "delivery_id": "D050",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-22",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 52,
+    "basket_inr": 804
+  },
+  {
+    "delivery_id": "D051",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-23",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 26,
+    "basket_inr": 290
+  },
+  {
+    "delivery_id": "D052",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-24",
+    "zone": "West",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 613
+  },
+  {
+    "delivery_id": "D053",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-25",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 21,
+    "basket_inr": 619
+  },
+  {
+    "delivery_id": "D054",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-26",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 31,
+    "basket_inr": 209
+  },
+  {
+    "delivery_id": "D055",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-27",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 20,
+    "basket_inr": 847
+  },
+  {
+    "delivery_id": "D056",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-28",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 30,
+    "basket_inr": 717
+  },
+  {
+    "delivery_id": "D057",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-01",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 29,
+    "basket_inr": 331
+  },
+  {
+    "delivery_id": "D058",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-02",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 18,
+    "basket_inr": 817
+  },
+  {
+    "delivery_id": "D059",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-03",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 33,
+    "basket_inr": 407
+  },
+  {
+    "delivery_id": "D060",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-04",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 32,
+    "basket_inr": 301
+  },
+  {
+    "delivery_id": "D061",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-05",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 26,
+    "basket_inr": 883
+  },
+  {
+    "delivery_id": "D062",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-06",
+    "zone": "East",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 362
+  },
+  {
+    "delivery_id": "D063",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-07",
+    "zone": "South",
+    "status": "Cancelled",
+    "promised_min": 35,
+    "actual_min": null,
+    "basket_inr": 685
+  },
+  {
+    "delivery_id": "D064",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-08",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 26,
+    "basket_inr": 675
+  },
+  {
+    "delivery_id": "D065",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-09",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 36,
+    "basket_inr": 809
+  },
+  {
+    "delivery_id": "D066",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-10",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 20,
+    "basket_inr": 1015
+  },
+  {
+    "delivery_id": "D067",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-11",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 30,
+    "basket_inr": 165
+  },
+  {
+    "delivery_id": "D068",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-12",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 50,
+    "basket_inr": 931
+  },
+  {
+    "delivery_id": "D069",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-13",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 28,
+    "basket_inr": 785
+  },
+  {
+    "delivery_id": "D070",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-14",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 38,
+    "basket_inr": 535
+  },
+  {
+    "delivery_id": "D071",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-15",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 31,
+    "basket_inr": 533
+  },
+  {
+    "delivery_id": "D072",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-16",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 58,
+    "basket_inr": 571
+  },
+  {
+    "delivery_id": "D073",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-17",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 36,
+    "basket_inr": 161
+  },
+  {
+    "delivery_id": "D074",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-18",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 38,
+    "basket_inr": 703
+  },
+  {
+    "delivery_id": "D075",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-19",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 49,
+    "basket_inr": 1053
+  },
+  {
+    "delivery_id": "D076",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-20",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 37,
+    "basket_inr": 723
+  },
+  {
+    "delivery_id": "D077",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-21",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 730
+  },
+  {
+    "delivery_id": "D078",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-22",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 25,
+    "basket_inr": 920
+  },
+  {
+    "delivery_id": "D079",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-23",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 17,
+    "basket_inr": 598
+  },
+  {
+    "delivery_id": "D080",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-24",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 29,
+    "basket_inr": 940
+  },
+  {
+    "delivery_id": "D081",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-25",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 35,
+    "actual_min": null,
+    "basket_inr": 911
+  },
+  {
+    "delivery_id": "D082",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-26",
+    "zone": "East",
+    "status": "Cancelled",
+    "promised_min": 35,
+    "actual_min": null,
+    "basket_inr": 398
+  },
+  {
+    "delivery_id": "D083",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-27",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 19,
+    "basket_inr": 580
+  },
+  {
+    "delivery_id": "D084",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-28",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 26,
+    "basket_inr": 682
+  },
+  {
+    "delivery_id": "D085",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-01",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 35,
+    "actual_min": null,
+    "basket_inr": 445
+  },
+  {
+    "delivery_id": "D086",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-02",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 55,
+    "basket_inr": 315
+  },
+  {
+    "delivery_id": "D087",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-03",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 26,
+    "basket_inr": 1017
+  },
+  {
+    "delivery_id": "D088",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-04",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 54,
+    "basket_inr": 655
+  },
+  {
+    "delivery_id": "D089",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-05",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 1094
+  },
+  {
+    "delivery_id": "D090",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-06",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 32,
+    "basket_inr": 180
+  },
+  {
+    "delivery_id": "D091",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-07",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 39,
+    "basket_inr": 474
+  },
+  {
+    "delivery_id": "D092",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-08",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 20,
+    "basket_inr": 304
+  },
+  {
+    "delivery_id": "D093",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-09",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 27,
+    "basket_inr": 766
+  },
+  {
+    "delivery_id": "D094",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-10",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 34,
+    "basket_inr": 532
+  },
+  {
+    "delivery_id": "D095",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-11",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 26,
+    "basket_inr": 698
+  },
+  {
+    "delivery_id": "D096",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-12",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 33,
+    "basket_inr": 584
+  },
+  {
+    "delivery_id": "D097",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-13",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 363
+  },
+  {
+    "delivery_id": "D098",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-14",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 36,
+    "basket_inr": 929
+  },
+  {
+    "delivery_id": "D099",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-15",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 20,
+    "basket_inr": 479
+  },
+  {
+    "delivery_id": "D100",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-16",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 35,
+    "basket_inr": 389
+  },
+  {
+    "delivery_id": "D101",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-17",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 764
+  },
+  {
+    "delivery_id": "D102",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-18",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 39,
+    "basket_inr": 618
+  },
+  {
+    "delivery_id": "D103",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-19",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 48,
+    "basket_inr": 440
+  },
+  {
+    "delivery_id": "D104",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-20",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 62,
+    "basket_inr": 782
+  },
+  {
+    "delivery_id": "D105",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-21",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 29,
+    "basket_inr": 1148
+  },
+  {
+    "delivery_id": "D106",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-22",
+    "zone": "East",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 975
+  },
+  {
+    "delivery_id": "D107",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-23",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 22,
+    "basket_inr": 373
+  },
+  {
+    "delivery_id": "D108",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-24",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 16,
+    "basket_inr": 283
+  },
+  {
+    "delivery_id": "D109",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-25",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 45,
+    "basket_inr": 881
+  },
+  {
+    "delivery_id": "D110",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-26",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 46,
+    "basket_inr": 271
+  },
+  {
+    "delivery_id": "D111",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-27",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 40,
+    "basket_inr": 613
+  },
+  {
+    "delivery_id": "D112",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-28",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 34,
+    "basket_inr": 627
+  },
+  {
+    "delivery_id": "D113",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-01",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 23,
+    "basket_inr": 281
+  },
+  {
+    "delivery_id": "D114",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-02",
+    "zone": "East",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 704
+  },
+  {
+    "delivery_id": "D115",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-03",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 22,
+    "basket_inr": 1102
+  },
+  {
+    "delivery_id": "D116",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-04",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 24,
+    "basket_inr": 180
+  },
+  {
+    "delivery_id": "D117",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-05",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 26,
+    "basket_inr": 154
+  },
+  {
+    "delivery_id": "D118",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-06",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 23,
+    "basket_inr": 568
+  },
+  {
+    "delivery_id": "D119",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-07",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 30,
+    "basket_inr": 654
+  },
+  {
+    "delivery_id": "D120",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-08",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 37,
+    "basket_inr": 364
+  },
+  {
+    "delivery_id": "D121",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-09",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 175
+  },
+  {
+    "delivery_id": "D122",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-10",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 40,
+    "basket_inr": 381
+  },
+  {
+    "delivery_id": "D123",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-11",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 34,
+    "basket_inr": 603
+  },
+  {
+    "delivery_id": "D124",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-12",
+    "zone": "West",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 1058
+  },
+  {
+    "delivery_id": "D125",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-13",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 15,
+    "basket_inr": 592
+  },
+  {
+    "delivery_id": "D126",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-14",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 17,
+    "basket_inr": 1094
+  },
+  {
+    "delivery_id": "D127",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-15",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 24,
+    "basket_inr": 612
+  },
+  {
+    "delivery_id": "D128",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-16",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 21,
+    "basket_inr": 714
+  },
+  {
+    "delivery_id": "D129",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-17",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 28,
+    "basket_inr": 1088
+  },
+  {
+    "delivery_id": "D130",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-18",
+    "zone": "East",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 435
+  },
+  {
+    "delivery_id": "D131",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-19",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 35,
+    "basket_inr": 689
+  },
+  {
+    "delivery_id": "D132",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-20",
+    "zone": "West",
+    "status": "Cancelled",
+    "promised_min": 35,
+    "actual_min": null,
+    "basket_inr": 832
+  },
+  {
+    "delivery_id": "D133",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-21",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 35,
+    "basket_inr": 1110
+  },
+  {
+    "delivery_id": "D134",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-22",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 32,
+    "basket_inr": 492
+  },
+  {
+    "delivery_id": "D135",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-23",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 34,
+    "basket_inr": 578
+  },
+  {
+    "delivery_id": "D136",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-24",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 15,
+    "basket_inr": 424
+  },
+  {
+    "delivery_id": "D137",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-25",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 563
+  },
+  {
+    "delivery_id": "D138",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-26",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 45,
+    "basket_inr": 769
+  },
+  {
+    "delivery_id": "D139",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-27",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 38,
+    "basket_inr": 695
+  },
+  {
+    "delivery_id": "D140",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-28",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 27,
+    "basket_inr": 317
+  },
+  {
+    "delivery_id": "D141",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-01",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 16,
+    "basket_inr": 427
+  },
+  {
+    "delivery_id": "D142",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-02",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 61,
+    "basket_inr": 1145
+  },
+  {
+    "delivery_id": "D143",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-03",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 20,
+    "basket_inr": 975
+  },
+  {
+    "delivery_id": "D144",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-04",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 30,
+    "basket_inr": 461
+  },
+  {
+    "delivery_id": "D145",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-05",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 42,
+    "basket_inr": 203
+  },
+  {
+    "delivery_id": "D146",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-06",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 23,
+    "basket_inr": 337
+  },
+  {
+    "delivery_id": "D147",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-07",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 38,
+    "basket_inr": 951
+  },
+  {
+    "delivery_id": "D148",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-08",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 52,
+    "basket_inr": 421
+  },
+  {
+    "delivery_id": "D149",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-09",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 63,
+    "basket_inr": 595
+  },
+  {
+    "delivery_id": "D150",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-10",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 43,
+    "basket_inr": 577
+  },
+  {
+    "delivery_id": "D151",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-11",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 33,
+    "basket_inr": 839
+  },
+  {
+    "delivery_id": "D152",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-12",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 35,
+    "basket_inr": 909
+  },
+  {
+    "delivery_id": "D153",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-13",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 34,
+    "basket_inr": 1123
+  },
+  {
+    "delivery_id": "D154",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-14",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 45,
+    "basket_inr": 961
+  },
+  {
+    "delivery_id": "D155",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-15",
+    "zone": "South",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 1104
+  },
+  {
+    "delivery_id": "D156",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-16",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 27,
+    "basket_inr": 958
+  },
+  {
+    "delivery_id": "D157",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-17",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 29,
+    "basket_inr": 708
+  },
+  {
+    "delivery_id": "D158",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-18",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 21,
+    "basket_inr": 818
+  },
+  {
+    "delivery_id": "D159",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-19",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 28,
+    "basket_inr": 640
+  },
+  {
+    "delivery_id": "D160",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-20",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 35,
+    "basket_inr": 1126
+  },
+  {
+    "delivery_id": "D161",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-21",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 345
+  },
+  {
+    "delivery_id": "D162",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-22",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 41,
+    "basket_inr": 751
+  },
+  {
+    "delivery_id": "D163",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-23",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 30,
+    "basket_inr": 677
+  },
+  {
+    "delivery_id": "D164",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-24",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 24,
+    "basket_inr": 1011
+  },
+  {
+    "delivery_id": "D165",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-25",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 35,
+    "actual_min": null,
+    "basket_inr": 634
+  },
+  {
+    "delivery_id": "D166",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-26",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 20,
+    "basket_inr": 624
+  },
+  {
+    "delivery_id": "D167",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-27",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 52,
+    "basket_inr": 470
+  },
+  {
+    "delivery_id": "D168",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-28",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 29,
+    "basket_inr": 764
+  },
+  {
+    "delivery_id": "D169",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-01",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 21,
+    "basket_inr": 450
+  },
+  {
+    "delivery_id": "D170",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-02",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 33,
+    "basket_inr": 168
+  },
+  {
+    "delivery_id": "D171",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-03",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 44,
+    "basket_inr": 1094
+  },
+  {
+    "delivery_id": "D172",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-04",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 39,
+    "basket_inr": 1100
+  },
+  {
+    "delivery_id": "D173",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-05",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 29,
+    "basket_inr": 1018
+  },
+  {
+    "delivery_id": "D174",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-06",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 25,
+    "basket_inr": 560
+  },
+  {
+    "delivery_id": "D175",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-07",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 17,
+    "basket_inr": 790
+  },
+  {
+    "delivery_id": "D176",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-08",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 24,
+    "basket_inr": 588
+  },
+  {
+    "delivery_id": "D177",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-09",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 31,
+    "basket_inr": 546
+  },
+  {
+    "delivery_id": "D178",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-10",
+    "zone": "East",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 749
+  },
+  {
+    "delivery_id": "D179",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-11",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 26,
+    "basket_inr": 579
+  },
+  {
+    "delivery_id": "D180",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-12",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 36,
+    "basket_inr": 993
+  },
+  {
+    "delivery_id": "D181",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-13",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 20,
+    "basket_inr": 1095
+  },
+  {
+    "delivery_id": "D182",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-14",
+    "zone": "East",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 246
+  },
+  {
+    "delivery_id": "D183",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-15",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 37,
+    "basket_inr": 1060
+  },
+  {
+    "delivery_id": "D184",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-16",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 34,
+    "basket_inr": 178
+  },
+  {
+    "delivery_id": "D185",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-17",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 25,
+    "basket_inr": 752
+  },
+  {
+    "delivery_id": "D186",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-18",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 57,
+    "basket_inr": 806
+  },
+  {
+    "delivery_id": "D187",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-19",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 24,
+    "basket_inr": 868
+  },
+  {
+    "delivery_id": "D188",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-20",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 31,
+    "basket_inr": 234
+  },
+  {
+    "delivery_id": "D189",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-21",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 28,
+    "basket_inr": 712
+  },
+  {
+    "delivery_id": "D190",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-22",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 36,
+    "basket_inr": 374
+  },
+  {
+    "delivery_id": "D191",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-23",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 27,
+    "basket_inr": 356
+  },
+  {
+    "delivery_id": "D192",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-24",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 29,
+    "basket_inr": 962
+  },
+  {
+    "delivery_id": "D193",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-25",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 20,
+    "basket_inr": 1072
+  },
+  {
+    "delivery_id": "D194",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-26",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 57,
+    "basket_inr": 430
+  },
+  {
+    "delivery_id": "D195",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-27",
+    "zone": "South",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 929
+  },
+  {
+    "delivery_id": "D196",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-28",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 54,
+    "basket_inr": 591
+  },
+  {
+    "delivery_id": "D197",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-01",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 32,
+    "basket_inr": 893
+  },
+  {
+    "delivery_id": "D198",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-02",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 63,
+    "basket_inr": 987
+  },
+  {
+    "delivery_id": "D199",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-03",
+    "zone": "South",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 202
+  },
+  {
+    "delivery_id": "D200",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-04",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 51,
+    "basket_inr": 1024
+  },
+  {
+    "delivery_id": "D201",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-05",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 35,
+    "basket_inr": 582
+  },
+  {
+    "delivery_id": "D202",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-06",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 37,
+    "basket_inr": 388
+  },
+  {
+    "delivery_id": "D203",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-07",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 34,
+    "basket_inr": 522
+  },
+  {
+    "delivery_id": "D204",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-08",
+    "zone": "West",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 773
+  },
+  {
+    "delivery_id": "D205",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-09",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 29,
+    "basket_inr": 1011
+  },
+  {
+    "delivery_id": "D206",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-10",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 40,
+    "basket_inr": 833
+  },
+  {
+    "delivery_id": "D207",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-11",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 33,
+    "basket_inr": 407
+  },
+  {
+    "delivery_id": "D208",
+    "restaurant_id": "R012",
+    "order_date": "2026-11-12",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 52,
+    "basket_inr": 757
+  },
+  {
+    "delivery_id": "D209",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-13",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 26,
+    "basket_inr": 547
+  },
+  {
+    "delivery_id": "D210",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-14",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 31,
+    "basket_inr": 1097
+  },
+  {
+    "delivery_id": "D211",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-15",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 25,
+    "basket_inr": 255
+  },
+  {
+    "delivery_id": "D212",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-16",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 40,
+    "basket_inr": 1125
+  },
+  {
+    "delivery_id": "D213",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-17",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 564
+  },
+  {
+    "delivery_id": "D214",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-18",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 50,
+    "basket_inr": 818
+  },
+  {
+    "delivery_id": "D215",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-19",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 59,
+    "basket_inr": 864
+  },
+  {
+    "delivery_id": "D216",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-20",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 27,
+    "basket_inr": 758
+  },
+  {
+    "delivery_id": "D217",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-21",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 55,
+    "basket_inr": 916
+  },
+  {
+    "delivery_id": "D218",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-22",
+    "zone": "East",
+    "status": "Cancelled",
+    "promised_min": 35,
+    "actual_min": null,
+    "basket_inr": 271
+  },
+  {
+    "delivery_id": "D219",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-23",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 32,
+    "basket_inr": 493
+  },
+  {
+    "delivery_id": "D220",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-24",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 21,
+    "basket_inr": 467
+  },
+  {
+    "delivery_id": "D221",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-25",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 30,
+    "actual_min": null,
+    "basket_inr": 338
+  },
+  {
+    "delivery_id": "D222",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-26",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 51,
+    "basket_inr": 1136
+  },
+  {
+    "delivery_id": "D223",
+    "restaurant_id": "R001",
+    "order_date": "2026-11-27",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 25,
+    "basket_inr": 542
+  },
+  {
+    "delivery_id": "D224",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-28",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 50,
+    "basket_inr": 468
+  },
+  {
+    "delivery_id": "D225",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-01",
+    "zone": "Central",
+    "status": "Cancelled",
+    "promised_min": 40,
+    "actual_min": null,
+    "basket_inr": 543
+  },
+  {
+    "delivery_id": "D226",
+    "restaurant_id": "R005",
+    "order_date": "2026-11-02",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 35,
+    "basket_inr": 701
+  },
+  {
+    "delivery_id": "D227",
+    "restaurant_id": "R007",
+    "order_date": "2026-11-03",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 34,
+    "basket_inr": 891
+  },
+  {
+    "delivery_id": "D228",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-04",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 53,
+    "basket_inr": 481
+  },
+  {
+    "delivery_id": "D229",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-05",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 38,
+    "basket_inr": 719
+  },
+  {
+    "delivery_id": "D230",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-06",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 44,
+    "basket_inr": 645
+  },
+  {
+    "delivery_id": "D231",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-07",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 21,
+    "basket_inr": 587
+  },
+  {
+    "delivery_id": "D232",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-08",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 26,
+    "basket_inr": 617
+  },
+  {
+    "delivery_id": "D233",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-09",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 20,
+    "basket_inr": 311
+  },
+  {
+    "delivery_id": "D234",
+    "restaurant_id": "R011",
+    "order_date": "2026-11-10",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 35,
+    "basket_inr": 757
+  },
+  {
+    "delivery_id": "D235",
+    "restaurant_id": "R009",
+    "order_date": "2026-11-11",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 35,
+    "actual_min": 42,
+    "basket_inr": 227
+  },
+  {
+    "delivery_id": "D236",
+    "restaurant_id": "R003",
+    "order_date": "2026-11-12",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 18,
+    "basket_inr": 1065
+  },
+  {
+    "delivery_id": "D237",
+    "restaurant_id": "R002",
+    "order_date": "2026-11-13",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 38,
+    "basket_inr": 815
+  },
+  {
+    "delivery_id": "D238",
+    "restaurant_id": "R008",
+    "order_date": "2026-11-14",
+    "zone": "East",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 57,
+    "basket_inr": 1029
+  },
+  {
+    "delivery_id": "D239",
+    "restaurant_id": "R010",
+    "order_date": "2026-11-15",
+    "zone": "South",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 26,
+    "basket_inr": 267
+  },
+  {
+    "delivery_id": "D240",
+    "restaurant_id": "R004",
+    "order_date": "2026-11-16",
+    "zone": "West",
+    "status": "Delivered",
+    "promised_min": 30,
+    "actual_min": 26,
+    "basket_inr": 361
+  },
+  {
+    "delivery_id": "D001",
+    "restaurant_id": "R006",
+    "order_date": "2026-11-01",
+    "zone": "Central",
+    "status": "Delivered",
+    "promised_min": 40,
+    "actual_min": 31,
+    "basket_inr": 906
+  }
+]

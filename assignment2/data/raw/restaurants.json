@@ -1,0 +1,62 @@
+[
+  {
+    "_id": "R001",
+    "cuisine": "North Indian",
+    "name": "Restaurant 01"
+  },
+  {
+    "_id": "R002",
+    "cuisine": "Continental",
+    "name": "Restaurant 02"
+  },
+  {
+    "_id": "R003",
+    "cuisine": "South Indian",
+    "name": "Restaurant 03"
+  },
+  {
+    "_id": "R004",
+    "cuisine": "Fast Food",
+    "name": "Restaurant 04"
+  },
+  {
+    "_id": "R005",
+    "cuisine": "North Indian",
+    "name": "Restaurant 05"
+  },
+  {
+    "_id": "R006",
+    "cuisine": "Continental",
+    "name": "Restaurant 06"
+  },
+  {
+    "_id": "R007",
+    "cuisine": "South Indian",
+    "name": "Restaurant 07"
+  },
+  {
+    "_id": "R008",
+    "cuisine": "Fast Food",
+    "name": "Restaurant 08"
+  },
+  {
+    "_id": "R009",
+    "cuisine": "North Indian",
+    "name": "Restaurant 09"
+  },
+  {
+    "_id": "R010",
+    "cuisine": "Continental",
+    "name": "Restaurant 10"
+  },
+  {
+    "_id": "R011",
+    "cuisine": "South Indian",
+    "name": "Restaurant 11"
+  },
+  {
+    "_id": "R012",
+    "cuisine": "Fast Food",
+    "name": "Restaurant 12"
+  }
+]
