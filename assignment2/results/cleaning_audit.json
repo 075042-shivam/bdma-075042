@@ -1,0 +1,37 @@
+[
+  {
+    "id": "D002",
+    "action": "correct",
+    "reason": "normalize zone"
+  },
+  {
+    "id": "D003",
+    "action": "correct",
+    "reason": "cast basket_inr to integer"
+  },
+  {
+    "id": "D005",
+    "action": "quarantine",
+    "reason": "invalid November date"
+  },
+  {
+    "id": "D007",
+    "action": "quarantine",
+    "reason": "broken restaurant reference"
+  },
+  {
+    "id": "D009",
+    "action": "quarantine",
+    "reason": "invalid promised minutes"
+  },
+  {
+    "id": "D011",
+    "action": "quarantine",
+    "reason": "missing zone"
+  },
+  {
+    "id": "D001",
+    "action": "remove",
+    "reason": "duplicate business key"
+  }
+]
