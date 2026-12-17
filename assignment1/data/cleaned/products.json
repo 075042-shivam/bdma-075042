@@ -1,0 +1,98 @@
+[
+  {
+    "_id": "P001",
+    "name": "Earbuds",
+    "category": "Audio",
+    "price_inr": 1499
+  },
+  {
+    "_id": "P002",
+    "name": "Mouse",
+    "category": "Accessories",
+    "price_inr": 699
+  },
+  {
+    "_id": "P003",
+    "name": "Keyboard",
+    "category": "Accessories",
+    "price_inr": 1199
+  },
+  {
+    "_id": "P004",
+    "name": "USB Hub",
+    "category": "Accessories",
+    "price_inr": 899
+  },
+  {
+    "_id": "P005",
+    "name": "Charger",
+    "category": "Power",
+    "price_inr": 999
+  },
+  {
+    "_id": "P006",
+    "name": "Webcam",
+    "category": "Accessories",
+    "price_inr": 1899
+  },
+  {
+    "_id": "P007",
+    "name": "Power Bank",
+    "category": "Power",
+    "price_inr": 1699
+  },
+  {
+    "_id": "P008",
+    "name": "Headset",
+    "category": "Audio",
+    "price_inr": 2499
+  },
+  {
+    "_id": "P009",
+    "name": "Monitor",
+    "category": "Computing",
+    "price_inr": 8999
+  },
+  {
+    "_id": "P010",
+    "name": "SSD",
+    "category": "Computing",
+    "price_inr": 4999
+  },
+  {
+    "_id": "P011",
+    "name": "Router",
+    "category": "Networking",
+    "price_inr": 2199
+  },
+  {
+    "_id": "P012",
+    "name": "Speaker",
+    "category": "Audio",
+    "price_inr": 1999
+  },
+  {
+    "_id": "P013",
+    "name": "Tablet Stand",
+    "category": "Accessories",
+    "price_inr": 749
+  },
+  {
+    "_id": "P014",
+    "name": "HDMI Cable",
+    "category": "Accessories",
+    "price_inr": 449
+  },
+  {
+    "_id": "P015",
+    "name": "Laptop Sleeve",
+    "category": "Accessories",
+    "price_inr": 599
+  },
+  {
+    "_id": "P016",
+    "name": "Microphone",
+    "category": "Audio",
+    "price_inr": 2999
+  }
+]
