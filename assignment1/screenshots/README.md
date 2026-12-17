@@ -1,2 +1,3 @@
-# Query screenshots
-Actual MongoDB Atlas query outputs are in ../results/atlas_query_outputs.json, and runnable commands in ../queries.js. Screenshot evidence is supplementary; screenshots will be kept here if captured from the live Data Explorer. Never treat mock or recreated UI as execution evidence.
+# Query evidence screenshots
+
+Screenshots in this folder capture the **GitHub-rendered recorded query evidence**, containing actual MongoDB Atlas connector results, not the live Atlas Data Explorer UI. The browser session for Atlas was signed out. See [query evidence](query_evidence.md), [raw Atlas query results](../results/atlas_query_outputs.json), and [runnable queries](../queries.js). The screenshots supplement those reproducible artefacts; they are not a substitute for them.
