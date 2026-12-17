@@ -1,0 +1,122 @@
+[
+  {
+    "_id": "C001",
+    "segment": "Student",
+    "city": "Gurugram"
+  },
+  {
+    "_id": "C002",
+    "segment": "Professional",
+    "city": "Gurugram"
+  },
+  {
+    "_id": "C003",
+    "segment": "Family",
+    "city": "Gurugram"
+  },
+  {
+    "_id": "C004",
+    "segment": "Student",
+    "city": "Delhi"
+  },
+  {
+    "_id": "C005",
+    "segment": "Professional",
+    "city": "Delhi"
+  },
+  {
+    "_id": "C006",
+    "segment": "Family",
+    "city": "Delhi"
+  },
+  {
+    "_id": "C007",
+    "segment": "Student",
+    "city": "Noida"
+  },
+  {
+    "_id": "C008",
+    "segment": "Professional",
+    "city": "Noida"
+  },
+  {
+    "_id": "C009",
+    "segment": "Family",
+    "city": "Noida"
+  },
+  {
+    "_id": "C010",
+    "segment": "Student",
+    "city": "Gurugram"
+  },
+  {
+    "_id": "C011",
+    "segment": "Professional",
+    "city": "Gurugram"
+  },
+  {
+    "_id": "C012",
+    "segment": "Family",
+    "city": "Gurugram"
+  },
+  {
+    "_id": "C013",
+    "segment": "Student",
+    "city": "Delhi"
+  },
+  {
+    "_id": "C014",
+    "segment": "Professional",
+    "city": "Delhi"
+  },
+  {
+    "_id": "C015",
+    "segment": "Family",
+    "city": "Delhi"
+  },
+  {
+    "_id": "C016",
+    "segment": "Student",
+    "city": "Noida"
+  },
+  {
+    "_id": "C017",
+    "segment": "Professional",
+    "city": "Noida"
+  },
+  {
+    "_id": "C018",
+    "segment": "Family",
+    "city": "Noida"
+  },
+  {
+    "_id": "C019",
+    "segment": "Student",
+    "city": "Gurugram"
+  },
+  {
+    "_id": "C020",
+    "segment": "Professional",
+    "city": "Gurugram"
+  },
+  {
+    "_id": "C021",
+    "segment": "Family",
+    "city": "Gurugram"
+  },
+  {
+    "_id": "C022",
+    "segment": "Student",
+    "city": "Delhi"
+  },
+  {
+    "_id": "C023",
+    "segment": "Professional",
+    "city": "Delhi"
+  },
+  {
+    "_id": "C024",
+    "segment": "Family",
+    "city": "Delhi"
+  }
+]
