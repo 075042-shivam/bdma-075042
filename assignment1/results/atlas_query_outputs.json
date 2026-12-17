@@ -1,0 +1,187 @@
+{
+  "database": "bdma_075042_a1",
+  "execution": "MongoDB Atlas connector; actual aggregation execution; no fabricated output",
+  "results": {
+    "Q1_completed_high_value": [
+      {
+        "order_id": "O037",
+        "customer_id": "C005",
+        "order_date": "2026-10-09",
+        "total_inr": 33594
+      },
+      {
+        "order_id": "O025",
+        "customer_id": "C005",
+        "order_date": "2026-10-25",
+        "total_inr": 31395
+      },
+      {
+        "order_id": "O001",
+        "customer_id": "C003",
+        "order_date": "2026-10-01",
+        "total_inr": 31394
+      },
+      {
+        "order_id": "O061",
+        "customer_id": "C007",
+        "order_date": "2026-10-05",
+        "total_inr": 29945
+      },
+      {
+        "order_id": "O072",
+        "customer_id": "C006",
+        "order_date": "2026-10-16",
+        "total_inr": 26691
+      }
+    ],
+    "Q2_completed_high_value_count": [
+      {
+        "matching_orders": 48
+      }
+    ],
+    "Q3_embedded_lines": [
+      {
+        "order_id": "O001",
+        "total_inr": 31394,
+        "matching_lines": [
+          {
+            "product_id": "P009",
+            "qty": 3,
+            "unit_price_inr": 8999
+          }
+        ]
+      },
+      {
+        "order_id": "O004",
+        "total_inr": 7497,
+        "matching_lines": [
+          {
+            "product_id": "P008",
+            "qty": 3,
+            "unit_price_inr": 2499
+          }
+        ]
+      },
+      {
+        "order_id": "O006",
+        "total_inr": 8844,
+        "matching_lines": [
+          {
+            "product_id": "P008",
+            "qty": 3,
+            "unit_price_inr": 2499
+          }
+        ]
+      },
+      {
+        "order_id": "O021",
+        "total_inr": 6645,
+        "matching_lines": [
+          {
+            "product_id": "P011",
+            "qty": 2,
+            "unit_price_inr": 2199
+          }
+        ]
+      },
+      {
+        "order_id": "O022",
+        "total_inr": 13896,
+        "matching_lines": [
+          {
+            "product_id": "P010",
+            "qty": 2,
+            "unit_price_inr": 4999
+          }
+        ]
+      }
+    ],
+    "Q4_customer_join": [
+      {
+        "_id": "Professional",
+        "orders": 29,
+        "sales_inr": 291824
+      },
+      {
+        "_id": "Family",
+        "orders": 18,
+        "sales_inr": 175272
+      },
+      {
+        "_id": "Student",
+        "orders": 16,
+        "sales_inr": 158240
+      }
+    ],
+    "Q5_status_counts": [
+      {
+        "_id": "Cancelled",
+        "orders": 27,
+        "order_value_inr": 305438
+      },
+      {
+        "_id": "Completed",
+        "orders": 63,
+        "order_value_inr": 625336
+      },
+      {
+        "_id": "Pending",
+        "orders": 25,
+        "order_value_inr": 256198
+      }
+    ],
+    "V_count": [
+      {
+        "orders": 115
+      }
+    ],
+    "V_duplicate": [],
+    "V_missing_or_invalid": [],
+    "V_total_mismatch": [],
+    "V_orphan_customer": [],
+    "V_orphan_product": []
+  },
+  "find_high_value": {
+    "documents": [
+      {
+        "order_id": "O037",
+        "customer_id": "C005",
+        "order_date": "2026-10-09",
+        "total_inr": 33594
+      },
+      {
+        "order_id": "O025",
+        "customer_id": "C005",
+        "order_date": "2026-10-25",
+        "total_inr": 31395
+      },
+      {
+        "order_id": "O001",
+        "customer_id": "C003",
+        "order_date": "2026-10-01",
+        "total_inr": 31394
+      },
+      {
+        "order_id": "O061",
+        "customer_id": "C007",
+        "order_date": "2026-10-05",
+        "total_inr": 29945
+      },
+      {
+        "order_id": "O072",
+        "customer_id": "C006",
+        "order_date": "2026-10-16",
+        "total_inr": 26691
+      }
+    ],
+    "queryResultsCount": 48,
+    "appliedLimits": []
+  },
+  "count_high_value": {
+    "count": 48
+  },
+  "master_counts": {
+    "customers": 24,
+    "products": 16
+  }
+}

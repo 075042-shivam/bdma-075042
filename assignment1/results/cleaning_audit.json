@@ -1,0 +1,42 @@
+[
+  {
+    "id": "O004",
+    "action": "correct",
+    "reason": "normalize status"
+  },
+  {
+    "id": "O006",
+    "action": "correct",
+    "reason": "cast total_inr to integer"
+  },
+  {
+    "id": "O008",
+    "action": "quarantine",
+    "reason": "invalid October date"
+  },
+  {
+    "id": "O010",
+    "action": "quarantine",
+    "reason": "invalid line range; incompatible total"
+  },
+  {
+    "id": "O012",
+    "action": "quarantine",
+    "reason": "broken customer reference"
+  },
+  {
+    "id": "O014",
+    "action": "quarantine",
+    "reason": "broken product reference"
+  },
+  {
+    "id": "O016",
+    "action": "quarantine",
+    "reason": "missing customer ID"
+  },
+  {
+    "id": "O001",
+    "action": "remove",
+    "reason": "duplicate business key"
+  }
+]
